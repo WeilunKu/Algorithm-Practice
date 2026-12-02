@@ -1,3 +1,97 @@
-/Algorithm-Practice.slnx
+# ==============================
+# JetBrains Rider
+# ==============================
 
 .idea/
+*.sln.iml
+
+# Rider / ReSharper user-specific settings
+*.DotSettings.user
+
+
+# ==============================
+# .NET / C#
+# ==============================
+
+# Build output
+bin/
+obj/
+
+# Build artifacts
+artifacts/
+
+# Logs
+*.log
+
+# NuGet
+packages/
+*.nupkg
+
+
+# ==============================
+# Visual Studio
+# ==============================
+
+.vs/
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# Visual Studio build output
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+bld/
+[Bb]in/
+[Oo]bj/
+
+# Test results
+[Tt]est[Rr]esult*/
+*.trx
+
+# BenchmarkDotNet
+BenchmarkDotNet.Artifacts/
+
+
+# ==============================
+# Operating System
+# ==============================
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+# Linux
+*~
+
+
+# ==============================
+# Environment / Secrets
+# ==============================
+
+.env
+.env.*
+
+# Uncomment if you use local configuration files
+# appsettings.Development.json
+
+
+# ==============================
+# Crash / Temporary files
+# ==============================
+
+mono_crash.*
+*.tmp
+*.temp
+*.bak
+*.orig

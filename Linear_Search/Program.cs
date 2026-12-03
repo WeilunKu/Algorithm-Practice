@@ -19,8 +19,8 @@ internal static class Program
         Console.WriteLine($"Found it after {sol.step} steps.\n");
 
         Console.WriteLine(
-        "Worst Case Performance: O(n)\n" +
-        "Best Case Performance: O(1)\n" +
+        "Worst Case Performance: O(n) \n" +
+        "Best Case Performance: O(1) \n" +
         "Average Case Performance: O(n/1)"
         );
     }

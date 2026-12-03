@@ -1,0 +1,15 @@
+C:\Users\user\Desktop\My-C#\Algorithm-Practice\Intersection\bin\Debug\net10.0\Intersection.exe
+C:\Users\user\Desktop\My-C#\Algorithm-Practice\Intersection\bin\Debug\net10.0\Intersection.deps.json
+C:\Users\user\Desktop\My-C#\Algorithm-Practice\Intersection\bin\Debug\net10.0\Intersection.runtimeconfig.json
+C:\Users\user\Desktop\My-C#\Algorithm-Practice\Intersection\bin\Debug\net10.0\Intersection.dll
+C:\Users\user\Desktop\My-C#\Algorithm-Practice\Intersection\bin\Debug\net10.0\Intersection.pdb
+C:\Users\user\Desktop\My-C#\Algorithm-Practice\Intersection\obj\Debug\net10.0\Intersection.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\My-C#\Algorithm-Practice\Intersection\obj\Debug\net10.0\Intersection.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\My-C#\Algorithm-Practice\Intersection\obj\Debug\net10.0\Intersection.AssemblyInfo.cs
+C:\Users\user\Desktop\My-C#\Algorithm-Practice\Intersection\obj\Debug\net10.0\Intersection.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\My-C#\Algorithm-Practice\Intersection\obj\Debug\net10.0\Intersection.sourcelink.json
+C:\Users\user\Desktop\My-C#\Algorithm-Practice\Intersection\obj\Debug\net10.0\Intersection.dll
+C:\Users\user\Desktop\My-C#\Algorithm-Practice\Intersection\obj\Debug\net10.0\refint\Intersection.dll
+C:\Users\user\Desktop\My-C#\Algorithm-Practice\Intersection\obj\Debug\net10.0\Intersection.pdb
+C:\Users\user\Desktop\My-C#\Algorithm-Practice\Intersection\obj\Debug\net10.0\Intersection.genruntimeconfig.cache
+C:\Users\user\Desktop\My-C#\Algorithm-Practice\Intersection\obj\Debug\net10.0\ref\Intersection.dll

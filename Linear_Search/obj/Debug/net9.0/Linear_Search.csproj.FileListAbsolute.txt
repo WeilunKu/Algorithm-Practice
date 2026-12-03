@@ -1,0 +1,15 @@
+C:\Users\user\Desktop\My-C#\Algorithm-Practice\Linear_Search\obj\Debug\net9.0\Linear_Search.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\My-C#\Algorithm-Practice\Linear_Search\obj\Debug\net9.0\Linear_Search.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\My-C#\Algorithm-Practice\Linear_Search\obj\Debug\net9.0\Linear_Search.AssemblyInfo.cs
+C:\Users\user\Desktop\My-C#\Algorithm-Practice\Linear_Search\obj\Debug\net9.0\Linear_Search.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\My-C#\Algorithm-Practice\Linear_Search\obj\Debug\net9.0\Linear_Search.sourcelink.json
+C:\Users\user\Desktop\My-C#\Algorithm-Practice\Linear_Search\bin\Debug\net9.0\Linear_Search.exe
+C:\Users\user\Desktop\My-C#\Algorithm-Practice\Linear_Search\bin\Debug\net9.0\Linear_Search.deps.json
+C:\Users\user\Desktop\My-C#\Algorithm-Practice\Linear_Search\bin\Debug\net9.0\Linear_Search.runtimeconfig.json
+C:\Users\user\Desktop\My-C#\Algorithm-Practice\Linear_Search\bin\Debug\net9.0\Linear_Search.dll
+C:\Users\user\Desktop\My-C#\Algorithm-Practice\Linear_Search\bin\Debug\net9.0\Linear_Search.pdb
+C:\Users\user\Desktop\My-C#\Algorithm-Practice\Linear_Search\obj\Debug\net9.0\Linear_Search.dll
+C:\Users\user\Desktop\My-C#\Algorithm-Practice\Linear_Search\obj\Debug\net9.0\refint\Linear_Search.dll
+C:\Users\user\Desktop\My-C#\Algorithm-Practice\Linear_Search\obj\Debug\net9.0\Linear_Search.pdb
+C:\Users\user\Desktop\My-C#\Algorithm-Practice\Linear_Search\obj\Debug\net9.0\Linear_Search.genruntimeconfig.cache
+C:\Users\user\Desktop\My-C#\Algorithm-Practice\Linear_Search\obj\Debug\net9.0\ref\Linear_Search.dll

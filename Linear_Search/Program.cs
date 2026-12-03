@@ -1,9 +1,19 @@
 ﻿namespace Algorithm_Practice;
 
-class Program
+internal static class Program
 {
-    static void Main(string[] args)
+    public static void Main(string[] args)
     {
-        Console.WriteLine("Hello, World!");
+        Solution sol = new Solution();
+
+        int[] nums = Datas.numbers;
+        int target = 24;
+        int indexResult = sol.LinearSearch(nums, target);
+
+        Console.WriteLine(
+            indexResult != -1
+                ? $"Found number {target} at index {indexResult}."
+                : "Target does not exist"
+        );
     }
 }

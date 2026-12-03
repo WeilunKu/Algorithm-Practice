@@ -16,6 +16,12 @@ internal class Program
             ? $"Target {target} does not exist"
             : $"Found number {nums[target]} at index {resultIndex}"
         );
-        Console.WriteLine($"Found it after {sol.step} steps");
+        Console.WriteLine($"Found it after {sol.step} steps\n");
+        
+        Console.WriteLine(
+            "Worst Case Performance: O(log n)\n" +
+            "Best Case Performance: O(1)\n" +
+            "Average Case Performance: O(log n)"
+        );
     }
 }

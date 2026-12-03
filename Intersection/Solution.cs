@@ -7,13 +7,10 @@ public class Solution
         int[] result;
 
         HashSet<int> setA, setB, setC;
-        setA = new HashSet<int>(A);
-        setB = new HashSet<int>(B);
-        setC = new HashSet<int>([.. A, .. B]);
+        setA = A.ToHashSet();
+        setB = B.ToHashSet();
+        setC = setA.Union(setB).ToHashSet();
 
-        foreach (int item in setC)
-        {
-            Console.WriteLine(item);
-        }
+        
     }
 }

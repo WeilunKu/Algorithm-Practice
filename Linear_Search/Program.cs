@@ -7,14 +7,16 @@ internal static class Program
         Solution sol = new Solution();
 
         int[] nums = Datas.numbers;
-        int target = 24;
-        int indexResult = sol.LinearSearch(nums, target);
+        int target = Random.Shared.Next(0, nums.Length);
+        int resultIndex = sol.LinearSearch(nums, target);
 
         Console.WriteLine(
-            indexResult != -1
-                ? $"Found number {target} at index {indexResult}.\n"
-                : "Target does not exist\n"
+            resultIndex != -1
+                ? $"Found number {target} at index {resultIndex}."
+                : $"Target {target} does not exist"
         );
+        
+        Console.WriteLine($"Found it after {sol.step} steps.\n");
 
         Console.WriteLine(
         "Worst Case Performance: O(n)\n" +

@@ -2,7 +2,8 @@ namespace Binary_Search;
 
 public static class Datas
 {
-    static int[] numbers =
+    // Sorted Array
+    public static int[] numbers =
     {
         9,
         12,

@@ -9,7 +9,7 @@ internal class Program
         int[] A = new int[] { 1, 1, 2, 2, 3 };
         int[] B = new int[] { 1, 5, 3, 7, 4 };
         
-        sol.Intersection(A, B);
-        // sol.dictTest();
+        int[] resultIntersection = sol.Intersection(A, B);
+        Console.WriteLine($"Intersection: {string.Join(',', resultIntersection)}");
     }
 }

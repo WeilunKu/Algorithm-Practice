@@ -2,10 +2,11 @@
 
 public class Solution
 {
-    public void Intersection(int[] A, int[] B)
+    public int[] Intersection(int[] A, int[] B)
     {
         // init
-        int[] result, C;
+        int[] C;
+        List<int> result = new List<int>();
         HashSet<int> setA, setB;
         Dictionary<int, int> counter = new Dictionary<int, int>();
 
@@ -21,10 +22,13 @@ public class Solution
                 counter[item]++;
         }
 
-        foreach (var item in counter)
+        foreach (KeyValuePair<int, int> item in counter)
         {
-            Console.WriteLine(item);
+            if (item.Value > 0)
+                result?.Add(item.Key);
         }
+        
+        return result?.ToArray()!;
     }
 
     public void dictTest()

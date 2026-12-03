@@ -6,6 +6,9 @@ internal class Program
     {
         Solution sol = new Solution();
         
+        int[] A = new int[] { 1, 1, 2, 2, 3 };
+        int[] B = new int[] { 4, 5, 3, 7, 4 };
         
+        sol.Intersection(A, B);
     }
 }

@@ -3,4 +3,7 @@
     <Project Path="Binary_Search/Binary_Search.csproj" />
     <Project Path="Linear_Search/Linear_Search.csproj" />
   </Folder>
+  <Folder Name="/Technique/" />
+  <Folder Name="/Technique/Counter/" />
+  <Folder Name="/Technique/Pointer/" />
 </Solution>

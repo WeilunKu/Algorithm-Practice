@@ -10,5 +10,6 @@ internal class Program
         int[] B = new int[] { 1, 5, 3, 7, 4 };
         
         sol.Intersection(A, B);
+        // sol.dictTest();
     }
 }

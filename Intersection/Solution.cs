@@ -4,16 +4,40 @@ public class Solution
 {
     public void Intersection(int[] A, int[] B)
     {
+        // init
         int[] result, C;
-
         HashSet<int> setA, setB;
+        Dictionary<int, int> counter = new Dictionary<int, int>();
+
+        // logics
         setA = A.ToHashSet();
         setB = B.ToHashSet();
         
         C = setA.Concat(setB).ToArray();
-        
+
         foreach (int item in C)
+        {
+            if (!counter.TryAdd(item, 0)) // 試著增加 counter 計分表, 沒有該 key 就回傳 false
+                counter[item]++;
+        }
+
+        foreach (var item in counter)
+        {
             Console.WriteLine(item);
+        }
+    }
+
+    public void dictTest()
+    {
+        Dictionary<string, string> test = new Dictionary<string, string>();
         
+        test.Add("k-1", "v-1");
+        test.Add("k-2", "v-2");
+        test.Add("k-3", "v-3");
+
+        foreach (string key in test.Keys)
+        {
+            Console.WriteLine(test[key]);
+        }
     }
 }

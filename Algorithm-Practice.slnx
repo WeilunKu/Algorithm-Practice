@@ -4,6 +4,8 @@
     <Project Path="Linear_Search/Linear_Search.csproj" />
   </Folder>
   <Folder Name="/Technique/" />
-  <Folder Name="/Technique/Counter/" />
+  <Folder Name="/Technique/Counter/">
+    <Project Path="Intersection/Intersection.csproj" />
+  </Folder>
   <Folder Name="/Technique/Pointer/" />
 </Solution>

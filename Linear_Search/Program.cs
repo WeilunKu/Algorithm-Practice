@@ -12,8 +12,14 @@ internal static class Program
 
         Console.WriteLine(
             indexResult != -1
-                ? $"Found number {target} at index {indexResult}."
-                : "Target does not exist"
+                ? $"Found number {target} at index {indexResult}.\n"
+                : "Target does not exist\n"
+        );
+
+        Console.WriteLine(
+        "Worst Case Performance: O(n)\n" +
+        "Best Case Performance: O(1)\n" +
+        "Average Case Performance: O(n/1)"
         );
     }
 }

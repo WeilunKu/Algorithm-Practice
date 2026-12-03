@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Algorithm-Practice")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c3d6696394b1ee2ada0e172fb9da9de3ebeec2fa")]
 [assembly: System.Reflection.AssemblyProductAttribute("Algorithm-Practice")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Algorithm-Practice")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

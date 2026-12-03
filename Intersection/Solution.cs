@@ -4,13 +4,16 @@ public class Solution
 {
     public void Intersection(int[] A, int[] B)
     {
-        int[] result;
+        int[] result, C;
 
-        HashSet<int> setA, setB, setC;
+        HashSet<int> setA, setB;
         setA = A.ToHashSet();
         setB = B.ToHashSet();
-        setC = setA.Union(setB).ToHashSet();
-
+        
+        C = setA.Concat(setB).ToArray();
+        
+        foreach (int item in C)
+            Console.WriteLine(item);
         
     }
 }

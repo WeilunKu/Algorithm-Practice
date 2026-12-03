@@ -6,10 +6,14 @@ internal class Program
     {
         Solution sol = new Solution();
         
-        int[] A = new int[] { 1, 1, 2, 2, 3 };
-        int[] B = new int[] { 1, 5, 3, 7, 4 };
+        int[] A = Datas.Sampling();
+        int[] B = Datas.Sampling();
         
         int[] resultIntersection = sol.Intersection(A, B);
-        Console.WriteLine($"Intersection: {string.Join(',', resultIntersection)}");
+        Console.WriteLine(
+            $"A = {string.Join(",", A)}\n" +
+            $"B = {string.Join(",", B)}\n" +
+            $"Intersection: {string.Join(',', resultIntersection)}"
+        );
     }
 }

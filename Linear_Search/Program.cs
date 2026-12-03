@@ -7,13 +7,13 @@ internal static class Program
         Solution sol = new Solution();
 
         int[] nums = Datas.numbers;
-        int target = 24;
+        int target = Random.Shared.Next(0, nums.Length);
         int indexResult = sol.LinearSearch(nums, target);
 
         Console.WriteLine(
             indexResult != -1
                 ? $"Found number {target} at index {indexResult}.\n"
-                : "Target does not exist\n"
+                : $"Target {target} does not exist\n"
         );
 
         Console.WriteLine(

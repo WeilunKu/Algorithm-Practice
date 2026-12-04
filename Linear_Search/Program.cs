@@ -15,9 +15,9 @@ internal static class Program
                 ? $"Found number {target} at index {resultIndex}."
                 : $"Target {target} does not exist"
         );
-        
         Console.WriteLine($"Found it after {sol.step} steps.\n");
 
+        
         Console.WriteLine(
             "Worst Case Performance: O(n) \n" +
             "Best Case Performance: O(1) \n" +

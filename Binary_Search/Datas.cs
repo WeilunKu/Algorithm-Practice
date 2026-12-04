@@ -1,4 +1,4 @@
-namespace Binary_Search;
+namespace Algorithm_Practice;
 
 public static class Datas
 {

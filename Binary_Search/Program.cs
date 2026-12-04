@@ -1,4 +1,4 @@
-﻿namespace Binary_Search;
+﻿namespace Algorithm_Practice;
 
 internal class Program
 {
@@ -13,8 +13,8 @@ internal class Program
         
         Console.WriteLine(
             resultIndex == -1
-            ? $"Target {target} does not exist"
-            : $"Found number {nums[target]} at index {resultIndex}"
+                ? $"Target {target} does not exist"
+                : $"Found number {nums[target]} at index {resultIndex}"
         );
         Console.WriteLine($"Found it after {sol.step} steps\n");
         

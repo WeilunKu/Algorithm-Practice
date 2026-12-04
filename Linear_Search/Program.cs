@@ -12,10 +12,10 @@ internal static class Program
 
         Console.WriteLine(
             resultIndex != -1
-                ? $"Found number {target} at index {resultIndex}."
-                : $"Target {target} does not exist"
+                ? $"Found Number {target} At Index {resultIndex}."
+                : $"Target {target} Not Found."
         );
-        Console.WriteLine($"Found it after {sol.step} steps.\n");
+        Console.WriteLine($"Found it After {sol.step} Steps. \n");
 
         
         Console.WriteLine(

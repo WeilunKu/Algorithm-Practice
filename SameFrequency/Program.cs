@@ -6,7 +6,18 @@ class Program
     {
         Solution sol = new Solution();
 
-        Console.WriteLine(sol.SameFrequency("abbaac", "aabadc"));
+        Console.Write("write: ");
+        string[] inputs = Console.ReadLine()!.Split(' ');
+        if (inputs.Length > 2) return;
+        
+        bool sameFreq = sol.SameFrequency(inputs[0], inputs[1]);
+        string result = sameFreq
+            ? "Same Frequency"
+            : "Different Frequency";
+
+        Console.WriteLine(
+            $"datas {inputs[0]} & {inputs[1]} was {result}. \n\n" +
+            $"O(n)");
     }
 }
 

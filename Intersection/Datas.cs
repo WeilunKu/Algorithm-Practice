@@ -2,12 +2,12 @@ namespace Intersection;
 
 public class Datas
 {
-    public static int[] Sampling(int rate=10)
+    public static int[] Sampling(int range=10)
     {
-        int[] result = new int[rate];
+        int[] result = new int[range];
 
-        for (int i = 0; i < rate; i++)
-            result[i] = Random.Shared.Next(rate);
+        for (int i = 0; i < range; i++)
+            result[i] = Random.Shared.Next(range);
         
         return result;
     }

@@ -13,10 +13,10 @@ internal class Program
         
         Console.WriteLine(
             resultIndex == -1
-                ? $"Target {target} does not exist"
-                : $"Found number {nums[target]} at index {resultIndex}"
+                ? $"Target {target} Not Found."
+                : $"Found Number {nums[target]} At Index {resultIndex}."
         );
-        Console.WriteLine($"Found it after {sol.step} steps\n");
+        Console.WriteLine($"After {sol.step} Steps. \n");
         
         Console.WriteLine(
             "Worst Case Performance: O(log n) \n" +

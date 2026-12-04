@@ -1,4 +1,4 @@
-﻿namespace Algorithm_Practice;
+﻿namespace Linear_Search;
 
 internal static class Program
 {

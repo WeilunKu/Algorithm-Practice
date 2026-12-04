@@ -1,6 +1,6 @@
 namespace Intersection;
 
-public class Datas
+public static class Datas
 {
     public static int[] Sampling(int range=10)
     {

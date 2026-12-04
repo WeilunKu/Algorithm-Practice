@@ -1,4 +1,4 @@
-namespace Algorithm_Practice;
+namespace Linear_Search;
 
 public class Solution
 {

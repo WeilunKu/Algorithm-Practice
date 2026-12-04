@@ -1,6 +1,6 @@
-namespace Algorithm_Practice;
+namespace Linear_Search;
 
-public class Datas
+public static class Datas
 {
     public static int[] numbers =
     {

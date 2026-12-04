@@ -1,4 +1,4 @@
-namespace Algorithm_Practice;
+namespace SameFrequency;
 
 public class Solution
 {

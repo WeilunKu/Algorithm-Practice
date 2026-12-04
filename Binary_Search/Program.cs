@@ -1,4 +1,4 @@
-﻿namespace Algorithm_Practice;
+﻿namespace Binary_Search;
 
 internal class Program
 {

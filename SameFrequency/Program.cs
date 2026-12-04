@@ -16,7 +16,7 @@ class Program
             : "Different Frequency";
 
         Console.WriteLine(
-            $"datas {inputs[0]} & {inputs[1]} was {result}. \n\n" +
+            $"datas \"{inputs[0]}\" & \"{inputs[1]}\" was {result}. \n\n" +
             $"O(n)");
     }
 }

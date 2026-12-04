@@ -2,33 +2,28 @@ namespace Algorithm_Practice;
 
 public class Solution
 {
-    Dictionary<char, int>[] counters;
-    char[][] containers;
+    Dictionary<char, int>[]? counters;
+    char[][]? containers;
 
-    public Solution()
-    {
-        Initialize();
-    }
     
     // === API === //
     public bool SameFrequency(string A, string B)
     {
-        containers[0] = A.ToArray();
-        containers[1] = B.ToArray();
-
-        if (containers[0].Length != containers[1].Length)
-            return false;
+        Initialize();
+        
+        if (A.Equals(B)) return true;
+        if (A.Length != B.Length) return false;
+        
+        containers![0] = A.ToArray();
+        containers![1] = B.ToArray();
         
         UpdateCounter(containers[0], counters[0]);
         UpdateCounter(containers[1], counters[1]);
-        
-        Show(counters[0]);
-        Show(counters[1]);
 
-        foreach (KeyValuePair<char, int> item in counters[0])
+        foreach ((char key, int val) in counters[0])
         {
-            if (counters[1][item.Key] != item.Value ||
-                counters[0][item.Key] != counters[1][item.Key])
+            if (!counters[1].ContainsKey(key) ||
+                counters[1][key] != val)
                 return false;
         }
         

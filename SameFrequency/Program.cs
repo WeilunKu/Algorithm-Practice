@@ -6,7 +6,7 @@ class Program
     {
         Solution sol = new Solution();
 
-        Console.WriteLine(sol.SameFrequency("abba", "abab"));
+        Console.WriteLine(sol.SameFrequency("abbaac", "aabadc"));
     }
 }
 

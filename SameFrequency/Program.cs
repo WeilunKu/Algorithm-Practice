@@ -4,6 +4,12 @@ class Program
 {
     static void Main(string[] args)
     {
-        Console.WriteLine("Hello, World!");
+        Solution sol = new Solution();
+        
+        sol.SameFrequency("abbc", "aabc");
     }
 }
+
+
+// abbc, aabc => false
+// abba, abab => true

@@ -6,6 +6,7 @@
   <Folder Name="/Skills/" />
   <Folder Name="/Skills/Counter/">
     <Project Path="Intersection/Intersection.csproj" />
+    <Project Path="SameFrequency/SameFrequency.csproj" />
   </Folder>
   <Folder Name="/Skills/Pointer/" />
 </Solution>

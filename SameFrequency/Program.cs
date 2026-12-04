@@ -5,8 +5,8 @@ class Program
     static void Main(string[] args)
     {
         Solution sol = new Solution();
-        
-        sol.SameFrequency("abbc", "aabc");
+
+        Console.WriteLine(sol.SameFrequency("abba", "abab"));
     }
 }
 

@@ -2,33 +2,44 @@ namespace Algorithm_Practice;
 
 public class Solution
 {
-    Dictionary<char, int> counterA;
-    Dictionary<char, int> counterB;
+    Dictionary<char, int>[] counters;
+    char[][] containers;
 
     public Solution()
     {
-        counterA = new Dictionary<char, int>();
-        counterB = new Dictionary<char, int>();
+        Initialize();
     }
-    
     
     // === API === //
     public void SameFrequency(string A, string B)
     {
-        char[] arrA = A.ToArray();
-        char[] arrB = B.ToArray();
+        containers[0] = A.ToArray();
+        containers[1] = B.ToArray();
 
-        if (arrA.Length != arrB.Length) return;
+        if (containers[0].Length != containers[1].Length)
+            return;
         
-        UpdateCounter(arrA, counterA);
-        UpdateCounter(arrB, counterB);
+        UpdateCounter(containers[0], counters[0]);
+        UpdateCounter(containers[1], counters[1]);
         
-        Show(counterA);
-        Show(counterB);
+        Show(counters[0]);
+        Show(counters[1]);
     }
     
     
     // === Method === //
+    void Initialize()
+    {
+        counters = new Dictionary<char, int>[2];
+        containers = new char[2][];
+        
+        counters[0] = new Dictionary<char, int>();
+        counters[1] = new Dictionary<char, int>();
+
+        containers[0] = new char[] { };
+        containers[1] = new char[] { };
+    }
+    
     void UpdateCounter(
         char[] container,
         Dictionary<char, int> counter)

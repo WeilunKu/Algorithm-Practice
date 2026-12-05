@@ -10,8 +10,8 @@ public class Solution
         
         while (max >= min)
         {
-            Console.WriteLine($"min: {min}, max: {max}");
-
+            if (!text[min].Equals(text[max])) return false;
+            
             min++;
             max--;
         }

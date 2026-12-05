@@ -6,6 +6,7 @@ class Program
     {
         Solution sol = new Solution();
         
-        sol.IsPalindrome("0123456789");
+        // bool isPalindrome = sol.IsPalindrome();
+        sol.IsPalindrome("012345678");
     }
 }

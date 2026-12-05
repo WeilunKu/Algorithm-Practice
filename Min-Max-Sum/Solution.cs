@@ -10,16 +10,36 @@ public class Solution
         int maxValue = GetFirstValue(nums, size);
         
         int tempValue = maxValue;
-        for (int j = size; j < nums.Length; j++)
+        for (int i = size; i < nums.Length; i++)
         {
-            tempValue -= nums[j - size];
-            tempValue += nums[j];
+            tempValue -= nums[i - size];
+            tempValue += nums[i];
             
             if (tempValue > maxValue)
                 maxValue = tempValue;
         }
 
         return maxValue;
+    }
+
+    public int? MinConsecutiveSum(int[] nums, int size)
+    {
+        if (size > nums.Length)
+            return null;
+        
+        int minSum = GetFirstValue(nums, size);
+        
+        int tempValue = minSum;
+        for (int i = size; i < nums.Length; i++)
+        {
+            tempValue -= nums[i - size];
+            tempValue += nums[i];
+            
+            if (tempValue < minSum)
+                minSum = tempValue;
+        }
+        
+        return minSum;
     }
     
     // === Method === //

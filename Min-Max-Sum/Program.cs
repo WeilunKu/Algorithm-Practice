@@ -10,5 +10,6 @@ class Program
         int size = 3;
         
         Console.WriteLine($"sum = {sol.MaxConsecutiveSum(nums, size)}");
+        Console.WriteLine($"sum = {sol.MinConsecutiveSum(nums, size)}");
     }
 }

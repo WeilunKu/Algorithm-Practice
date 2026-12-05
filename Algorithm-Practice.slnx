@@ -3,12 +3,12 @@
     <Project Path="Binary_Search/Binary_Search.csproj" />
     <Project Path="Linear_Search/Linear_Search.csproj" />
   </Folder>
-  <Folder Name="/Skills/" />
-  <Folder Name="/Skills/Counter/">
+  <Folder Name="/Technique/" />
+  <Folder Name="/Technique/Counter/">
     <Project Path="Intersection/Intersection.csproj" />
     <Project Path="SameFrequency/SameFrequency.csproj" />
   </Folder>
-  <Folder Name="/Skills/Pointer/">
+  <Folder Name="/Technique/Pointer/">
     <Project Path="AveragePair/AveragePair.csproj" />
     <Project Path="Palindrome/Palindrome.csproj" />
     <Project Path="Subsequence/Subsequence.csproj" />

@@ -1,16 +1,18 @@
 namespace Palindrome;
 
-public class Datas
+public static class Datas
 {
-    public string[] Texts = new string[]
+    public static string[] Texts = new string[]
     {
         "tacocat",
-        "awesome",
+        "madam",
         "level",
         "kayak",
         "rotor",
-        "madam",
+        
         "foobar",
-        "happy"
+        "happy",
+        "awesome",
+        "1234567890"
     };
 }

@@ -6,6 +6,7 @@ internal class Program
     {
         Solution sol = new Solution();
 
+        Console.WriteLine("Subsequence Problem");
         string target, text;
         Console.Write("Target: "); target = Console.ReadLine() ?? string.Empty;
         Console.Write("Text: "); text = Console.ReadLine() ?? string.Empty;

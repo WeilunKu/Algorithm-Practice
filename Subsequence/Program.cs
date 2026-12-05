@@ -1,9 +1,14 @@
 ﻿namespace Subsequence;
 
-class Program
+internal class Program
 {
     static void Main(string[] args)
     {
-        Console.WriteLine("Hello, World!");
+        Solution sol = new Solution();
+
+        Console.WriteLine(sol.IsSubsequence("book", "brooklyn"));
     }
 }
+
+
+// book, brooklyn

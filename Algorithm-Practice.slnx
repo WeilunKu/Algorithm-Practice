@@ -5,9 +5,10 @@
   </Folder>
   <Folder Name="/Skills/" />
   <Folder Name="/Skills/Counter/">
-    <Project Path="AveragePair/AveragePair.csproj" />
     <Project Path="Intersection/Intersection.csproj" />
     <Project Path="SameFrequency/SameFrequency.csproj" />
   </Folder>
-  <Folder Name="/Skills/Pointer/" />
+  <Folder Name="/Skills/Pointer/">
+    <Project Path="AveragePair/AveragePair.csproj" />
+  </Folder>
 </Solution>

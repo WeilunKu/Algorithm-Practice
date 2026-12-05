@@ -6,7 +6,9 @@ public class Solution
 
     public bool IsSubsequence(string target, string text)
     {
-        if (text.Length == 0) return true;
+        Console.WriteLine($"target is empty string: {target.Equals(string.Empty)}");
+        if (target.Equals(string.Empty))
+            return true;
         
         int pointerTarget = 0;
 

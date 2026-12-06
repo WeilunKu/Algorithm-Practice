@@ -15,5 +15,6 @@
   </Folder>
   <Folder Name="/Technique/Sliding-Window/">
     <Project Path="Min-Max-Sum/Min-Max-Sum.csproj" />
+    <Project Path="MinSubarrayLength/MinSubarrayLength.csproj" />
   </Folder>
 </Solution>

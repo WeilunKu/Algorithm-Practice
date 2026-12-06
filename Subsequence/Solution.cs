@@ -1,9 +1,9 @@
+using System;
+
 namespace Subsequence;
 
 public class Solution
 {
-
-
     public bool IsSubsequence(string target, string text)
     {
         Console.WriteLine($"target is empty string: {target.Equals(string.Empty)}");

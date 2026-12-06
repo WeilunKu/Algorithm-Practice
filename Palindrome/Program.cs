@@ -1,4 +1,6 @@
-﻿namespace Palindrome;
+﻿using System;
+
+namespace Palindrome;
 
 class Program
 {

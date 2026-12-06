@@ -1,4 +1,6 @@
-﻿namespace SameFrequency;
+﻿using System;
+
+namespace SameFrequency;
 
 internal class Program
 {

@@ -1,4 +1,6 @@
-﻿namespace AveragePair;
+﻿using System.Collections.Generic;
+
+namespace AveragePair;
 
     internal class Program
     {

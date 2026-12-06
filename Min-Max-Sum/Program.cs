@@ -1,4 +1,6 @@
-﻿namespace Min_Max_Sum;
+﻿using System;
+
+namespace Min_Max_Sum;
 
 class Program
 {
@@ -9,7 +11,9 @@ class Program
         int[] nums = new int[] {2, 2, 7, 3, 10, 6, 1, -5, -12, 46, -11};
         int size = 3;
         
-        Console.WriteLine($"sum = {sol.MaxConsecutiveSum(nums, size)}");
-        Console.WriteLine($"sum = {sol.MinConsecutiveSum(nums, size)}");
+        Console.WriteLine($"max consecutive sum = {sol.MaxConsecutiveSum(nums, size)}");
+        Console.WriteLine($"min consecutive sum = {sol.MinConsecutiveSum(nums, size)}");
+        
+        Console.WriteLine("\nO(n)");
     }
 }

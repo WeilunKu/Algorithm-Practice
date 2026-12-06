@@ -1,4 +1,6 @@
-﻿namespace Subsequence;
+﻿using System;
+
+namespace Subsequence;
 
 internal class Program
 {

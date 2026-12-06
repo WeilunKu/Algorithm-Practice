@@ -1,3 +1,5 @@
+using System;
+
 namespace Intersection;
 
 public static class Datas

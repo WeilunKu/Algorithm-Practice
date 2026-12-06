@@ -13,4 +13,7 @@
     <Project Path="Palindrome/Palindrome.csproj" />
     <Project Path="Subsequence/Subsequence.csproj" />
   </Folder>
+  <Folder Name="/Technique/Sliding-Window/">
+    <Project Path="Min-Max-Sum/Min-Max-Sum.csproj" />
+  </Folder>
 </Solution>

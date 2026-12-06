@@ -1,4 +1,6 @@
-﻿namespace Intersection;
+﻿using System;
+
+namespace Intersection;
 
 internal class Program
 {

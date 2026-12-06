@@ -1,4 +1,7 @@
-﻿namespace Intersection;
+﻿using System.Collections.Generic;
+using System.Linq;
+
+namespace Intersection;
 
 public class Solution
 {

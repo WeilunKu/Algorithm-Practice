@@ -1,4 +1,7 @@
 <Solution>
+  <Folder Name="/Recursion/">
+    <Project Path="RecurisionSequence/RecurisionSequence.csproj" />
+  </Folder>
   <Folder Name="/Searches/">
     <Project Path="Binary_Search/Binary_Search.csproj" />
     <Project Path="Linear_Search/Linear_Search.csproj" />

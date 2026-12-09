@@ -7,8 +7,8 @@ class Program
     {
         Solution sol = new Solution();
 
-        int[] nums = new[] { 9, 8, 1, 4, 9, 5, 1, 2 };
-        int sum = 11;
+        int[] nums = new[] { 8, 1, 6, 15, 3, 16, 5, 7, 14, 30, 12 };
+        int sum = 60;
         Console.WriteLine(sol.MinSubLength(nums, sum));
     }
 }

@@ -1,4 +1,7 @@
 <Solution>
+  <Folder Name="/Recursion/">
+    <Project Path="RecurisionSequence/RecurisionSequence.csproj" />
+  </Folder>
   <Folder Name="/Searches/">
     <Project Path="Binary_Search/Binary_Search.csproj" />
     <Project Path="Linear_Search/Linear_Search.csproj" />
@@ -10,6 +13,7 @@
   </Folder>
   <Folder Name="/Technique/Pointer/">
     <Project Path="AveragePair/AveragePair.csproj" />
+    <Project Path="MinSubLength/MinSubLength.csproj" />
     <Project Path="Palindrome/Palindrome.csproj" />
     <Project Path="Subsequence/Subsequence.csproj" />
   </Folder>

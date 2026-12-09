@@ -10,11 +10,11 @@
   </Folder>
   <Folder Name="/Technique/Pointer/">
     <Project Path="AveragePair/AveragePair.csproj" />
+    <Project Path="MinSubLength/MinSubLength.csproj" />
     <Project Path="Palindrome/Palindrome.csproj" />
     <Project Path="Subsequence/Subsequence.csproj" />
   </Folder>
   <Folder Name="/Technique/Sliding-Window/">
     <Project Path="Min-Max-Sum/Min-Max-Sum.csproj" />
-    <Project Path="MinSubarrayLength/MinSubarrayLength.csproj" />
   </Folder>
 </Solution>
